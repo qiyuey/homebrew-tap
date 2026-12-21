@@ -1,6 +1,6 @@
 cask "bing-wallpaper-now" do
-  version "1.6.2"
-  sha256 "e285f9aabf30d985dc315f7bd5b4b82a08e106f0ccbd8695154a6f4601703e6d"
+  version "1.7.0"
+  sha256 "e1fbbed083001b8668043c01c7364de59090f7caa8cddeaec55c4247ece4701e"
 
   url "https://github.com/qiyuey/bing-wallpaper-now/releases/download/#{version}/Bing.Wallpaper.Now_#{version}_aarch64.dmg"
   name "Bing Wallpaper Now"
